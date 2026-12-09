@@ -1,0 +1,14 @@
+# Dependencies cho pipeline Python (Local PC & Google Colab)
+# 1. Cài PyTorch trước (chọn bản có CUDA nếu máy có GPU NVIDIA, hoặc bản CPU):
+#    pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+# 2. Cài các thư viện xuất mô hình và đánh giá:
+numpy>=1.24.0
+Pillow>=10.0.0
+onnx>=1.15.0
+onnx2tf>=1.20.0
+tensorflow>=2.16.0
+sng4onnx>=1.0.1
+onnx-graphsurgeon>=0.5.2
+psutil>=5.9.0
+ultralytics>=8.3.0
+

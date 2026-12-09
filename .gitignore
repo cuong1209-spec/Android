@@ -1,0 +1,53 @@
+# ==========================================
+# Model weights & large binary artifacts
+# (GitHub limits individual files to 100 MB)
+# ==========================================
+dcpt_ckpt-*/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.tflite
+*.pb
+*.h5
+python_pipeline/exported_models/
+python_pipeline/outputs_restored/
+python_pipeline/sample_test_5d/
+
+# ==========================================
+# Android Studio / Gradle
+# ==========================================
+AndroidApp/.gradle/
+AndroidApp/build/
+AndroidApp/app/build/
+AndroidApp/.idea/
+AndroidApp/.kotlin/
+AndroidApp/local.properties
+*.iml
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+*.log
+captures/
+.externalNativeBuild/
+.cxx/
+
+# ==========================================
+# Python
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# ==========================================
+# OS files
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
